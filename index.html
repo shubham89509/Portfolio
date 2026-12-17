@@ -1,433 +1,414 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <script defer src="assets/js/particle.js"></script>
-    <script defer src="assets/js/app.js"></script>
-    <title>Shubham Portfolio</title>
-    <link rel="icon" href="./assets/img/profilep.jpg" type="image/gif">
-  </head>
-  <body>
-    <!------------------ Header  ------------------------>
-    <!--------------- NavBar Starts --------------------->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shubham Singh · Python Developer (Django / DRF)</title>
+  <meta name="description" content="Shubham Singh is a Python developer with 4+ years building production Django and DRF systems: payment ledgers, reconciliation, role-based access, Celery jobs and Next.js frontends." />
+  <meta name="theme-color" content="#0b0d14" />
+  <link rel="canonical" href="https://portfolioshubhamsingh.netlify.app/" />
 
-    <header class="header">
-      <a href="#" class="logo">Shubham </a>
-      <div id="menu"> <svg class="icon">
-        <use
-          xlink:href="assets/img/sprite.svg#icon-menu"
-        ></use>
-      </svg></div>
-      <nav class="navbar">
-        <ul>
-          <li><a class="nav-items section-home active" href="#section-home">Home</a></li>
-          <li><a class="nav-items section-about" href="#section-about">About</a></li>
-          <li><a class="nav-items section-skills "  href="#section-skills">Skills & Educatoin</a></li>
-          <li><a class="nav-items section-work" href="#section-work">Work</a></li>
-          <li><a class="nav-items section-contact" href="#section-contact">Contact</a></li>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shubham Singh · Python Developer (Django / DRF)" />
+  <meta property="og:description" content="Django backends that don't lose payments. Ledgers, reconciliation and access control in production." />
+  <meta property="og:url" content="https://portfolioshubhamsingh.netlify.app/" />
+  <meta property="og:image" content="https://portfolioshubhamsingh.netlify.app/assets/img/shubham-portrait.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d14'/%3E%3Cpath d='M18 34l9 9 19-21' stroke='%23f0a43a' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script defer src="assets/js/app.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shubham Singh",
+    "jobTitle": "Python Developer",
+    "url": "https://portfolioshubhamsingh.netlify.app/",
+    "image": "https://portfolioshubhamsingh.netlify.app/assets/img/shubham-portrait.jpg",
+    "worksFor": { "@type": "Organization", "name": "Zucol" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Rewari", "addressRegion": "Haryana", "addressCountry": "IN" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Indira Gandhi University, Meerpur" },
+      { "@type": "CollegeOrUniversity", "name": "KLP College, Rewari" }
+    ],
+    "knowsAbout": ["Python", "Django", "Django REST Framework", "PostgreSQL", "MySQL", "Celery", "Redis", "Razorpay", "Next.js", "Docker", "AWS"],
+    "sameAs": ["https://github.com/shubham89509", "https://www.linkedin.com/in/shubham-singh-mmmm/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" aria-label="Shubham Singh, back to top">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+        <span>Shubham Singh</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li class="nav__mobile-only"><a href="#contact">Contact</a></li>
+          <li class="nav__mobile-only"><a href="assets/pdf/Shubham_Singh_Resume.pdf" download>Résumé (PDF)</a></li>
         </ul>
       </nav>
-    </header>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn" href="#contact">Get in touch</a>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!--------------- NavBar Ends ----------------------->
-    <!---------------- Header Ends  --------------------->
-    <main>
-      <!--------------- hero section starts --------------->
-      <section class="section home" id="section-home">
-        <div id="particles-js"></div>
-        <!-- Content-Box -->
-        <div class="content">
-          <h3 class="hero-heading">Hi There,<span class="wave"> 👋</span></h3>
-          <p class="hero-text">I Am <span id="type"></span></p>
-
-          <a href="#section-about" class="btn btn-primary">
-            About Me
-            <svg class="icon">
-              <use
-                class="icon"
-                xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"
-              ></use>
-            </svg>
-          </a>
-
-          <div class="social-box">
-            <div class="button">
-              <div class="icn">
-                <a href="https://github.com/shubham89509">
-                  <svg>
-                    <use xlink:href="assets/img/sprite.svg#icon-github"></use>
-                  </svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="button">
-              <div class="icn">
-                <a href="https://www.linkedin.com/in/shubham-singh-mmmm/">
-                  <svg>
-                    <use xlink:href="assets/img/sprite.svg#icon-linkedin"></use>
-                  </svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="button">
-              <div class="icn">
-                <a href="https://twitter.com/SinghNny">
-                  <svg>
-                    <use xlink:href="assets/img/sprite.svg#icon-twitter"></use>
-                  </svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="button">
-              <div class="icn">
-                <a href="https://www.instagram.com/its_me_ronny_singh/">
-                  <svg>
-                    <use
-                      xlink:href="assets/img/sprite.svg#icon-instagram"
-                    ></use>
-                  </svg>
-                </a>
-              </div>
-            </div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="who">
+            <img src="assets/img/shubham-portrait.webp" alt="" width="40" height="40" />
+            <span>
+              <strong>Shubham Singh</strong>
+              <span>Python developer · Django / DRF · Rewari, India</span>
+            </span>
+          </p>
+          <h1>Django backends that don't lose payments</h1>
+          <p class="hero__lede">
+            4+ years at Zucol building payment ledgers, reconciliation jobs and role-based access in
+            Django and DRF, with Next.js on top. I ship it, test it, and keep it running in production.
+          </p>
+          <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to Python / Django roles</p>
+          <div class="hero__cta">
+            <a class="btn btn--lg" href="#work">Read the case studies</a>
+            <a class="btn btn--lg btn--ghost" href="assets/pdf/Shubham_Singh_Resume.pdf" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+              Résumé
+            </a>
           </div>
         </div>
 
-        <!-- Image-Box -->
-        <div class="img-box  ">
-          <img
-            class="hero-img"
-            src="assets/img/Hero-img.svg"
-            alt="cartoon of men programming"
-          />
-        </div>
-      </section>
-      <!--------------- hero section Ends --------------->
-
-      <!--------------- About Section Start --------------->
-      <section class="section about" id="section-about">
-        <h2 class="heading">
-          <span class="icon">
-            <svg>
-              <use xlink:href="assets/img/sprite.svg#icon-user"></use>
-            </svg>
-          </span>
-          About <span class="me"> Me</span>
-        </h2>
-
-        <!-- About Box -->
-        <div class="about-box  ">
-          <div class="about-img slide-in from-left">
-            <img src="assets\img\profilep.jpg" alt="subender's photo" />
+        <figure class="console" aria-label="Illustration of an hourly reconciliation run">
+          <div class="console__bar">
+            <span class="console__title"><span class="live" aria-hidden="true"></span>reconcile · celery beat · hourly</span>
+            <span>next run <span id="nextRun">--:--</span></span>
           </div>
+          <ol class="ledger" id="ledger">
+            <li><span class="t">02:00:04</span><span class="id">pay_Nk3Q8vT1xLm2aB</span><span class="amt">₹5,100</span><span class="st st--ok">matched</span></li>
+            <li><span class="t">02:00:04</span><span class="id">pay_Nk3R2bW9cPq7Ze</span><span class="amt">₹1,001</span><span class="st st--ok">matched</span></li>
+            <li class="fix-row"><span class="t">02:00:05</span><span class="id">pay_Nk3Sg6Hd0Yt4Uf</span><span class="amt">₹21,000</span><span class="st st--fix">recovered</span></li>
+            <li class="note fix-row"><span class="t"></span><span class="why">Captured at gateway, no local record. The webhook never arrived</span></li>
+            <li><span class="t">02:00:05</span><span class="id">evt_Nk3T5mKa2Rw8Lo</span><span class="amt">—</span><span class="st st--drop">duplicate</span></li>
+            <li><span class="t">02:00:06</span><span class="id">pay_Nk3U1cXe7Vb3Js</span><span class="amt">₹501</span><span class="st st--ok">matched</span></li>
+            <li><span class="t">02:00:06</span><span class="id">pay_Nk3V9fQo4Gn6Wd</span><span class="amt">₹2,500</span><span class="st st--wait">pending</span></li>
+          </ol>
+          <div class="console__sum">
+            <div><span>Gateway payments scanned</span><strong data-count="1000">1,000</strong></div>
+            <div><span>Recovered</span><strong class="accent">1</strong></div>
+            <div><span>Duplicates dropped</span><strong>1</strong></div>
+          </div>
+          <figcaption>How the hourly two-way reconciliation I built for the Donation Management System works. Sample data</figcaption>
+        </figure>
+      </div>
 
-          <div class="about-content slide-in from-right">
-            <h2>Shubham Singh</h2>
-            <span class="tag">Frontend Developer</span>
-            <p>
-              I'm currently working in <b>Zucol Groups in Ganga Heights,Jaipur</b> as a <b>Java Devloper</b>. and i am also a Front-End Developer located in Haryana India, I have a serious passion for UI effects, animations and creating intuitive, dynamic user experiences and I enjoy making things that live on the internet. I can conjure a website from nothing into existence, fully formed. I do not use tricks, nor is this magic. I specialize in manipulating the very fabric of the web, its raw materials of HTML, CSS, JavaScript and React.   
-            </p>
-            <div class="personal-info">
-              <div>
-                <span class="red">Email</span>
-                :
-                <span href="shubham89509@gmail.com">shubham89509@gmail.com</span>
-              </div>
+      <div class="wrap">
+        <dl class="facts">
+          <div><dt>Years on production Django</dt><dd data-count="4">4+</dd></div>
+          <div><dt>Production platforms</dt><dd data-count="3">3</dd></div>
+          <div><dt>User roles with scoped access</dt><dd data-count="25">~25</dd></div>
+          <div><dt>Merged PRs on the payments system</dt><dd data-count="37">37</dd></div>
+        </dl>
+      </div>
+    </section>
 
-              <div>
-                <span class="red">Adress</span>
-                :
-                <span>Rewari, Haryana,India 123401</span>
-              </div>
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">Selected work</p>
+          <h2 id="work-title">Three production systems at Zucol</h2>
+          <p class="section__lede">Payments, people and permissions. The places where a bug costs money or exposes data</p>
+        </header>
 
-              <div>
-                <span class="red">Phone</span>
-                :
-                <span>+91-8950989378</span>
-              </div>
+        <article class="case case--lead">
+          <div class="case__head">
+            <div>
+              <p class="case__no">01 · Lead case study</p>
+              <h3>Donation Management System</h3>
+              <p class="case__sub">For NGOs and temples: online and offline donations, receipts, banking and expenses. Each client runs as its own isolated Docker Compose stack</p>
             </div>
-            <a href="assets\pdf\Shubham Resume Update.pdf" download>
-              Resume
-              <svg>
-                <use
-                  xlink:href="assets/img/sprite.svg#icon-download"
-                ></use></svg
-            ></a>
-          </div>
-        </div>
-      </section>
-
-      <!--------------- About Section Ends --------------->
-
-      <!--------Skills & Education Section Starts ---------->
-
-      <section class="section skills-education" id="section-skills">
-        <h2 class="heading">
-          <span class="icon">
-            <svg>
-              <use xlink:href="assets/img/sprite.svg#icon-graduation-cap"></use>
-            </svg>
-          </span>
-          Skills & <span class="me"> Education</span>
-        </h2>
-
-        <div class="row">
-          <div class="skills slide-in from-left">
-            <h4>Skills</h4>
-            <div class="skills-box">
-              <div class="box">
-                <div class="info">
-                  <img
-                    src="./assets/img/javascript.svg"
-                    alt="javascript icon"
-                  />
-                  <span>Javascript</span>
-                </div>
-              </div>
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/css.svg" alt="css3 icon" />
-                  <span>CSS 3</span>
-                </div>
-              </div>
-
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/react-js.svg" alt="React icon" />
-                  <span>React</span>
-                </div>
-              </div>
-
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/git-icon.svg" alt="Git icon" />
-                  <span>Git</span>
-                </div>
-              </div>
-
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/html5.svg" alt="HTML 5 icon" />
-                  <span>HTML 5</span>
-                </div>
-              </div>
-
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/icons8-github.svg" alt="GitHub icon" />
-                  <span>GitHub</span>
-                </div>
-              </div>
-
-              <div class="box">
-                <div class="info">
-                  <img src="./assets/img/c.svg" alt="C Language icon" />
-                  <span>C Lang.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="education slide-in from-right">
-            <h4>Education</h4>
-            <div class="education-box">
-              
-                  <div class="edu-card mar-top">
-                    <img src="assets\img\klp.jpg" alt="">
-                    <div class="edu-info">
-                      <h2>KLP college ,Rewari</h2>
-                      <h4><span>BCA</span></h4>
-                      <p>2015 - 2018 </p>
-                    </div>
-                  </div>
-
-                  <div class="edu-card mar-top">
-                    <img src="assets\img\igu.jpg" alt="">
-                    <div class="edu-info">
-                      <h2>Indira Gandhi University,Meerpur</h2>
-                      <h4><span>MCA</span></h4>
-                      <p>2019 - 2021 </p>
-                    </div>
-                  </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!--------Skills & Education Section ENDS ---------->
-
-      <!------------PROJECTS SECTION STARTS --------------->
-
-      <section class="section projects" id="section-work">
-        <div class="heading-block">
-          <h2 class="heading">
-              <svg>
-                <use xlink:href="assets/img/sprite.svg#icon-code"></use>
-              </svg>
-          
-           My<span class="me"> Projects</span>
-          </h2>
-        </div>
-
-        <div class="projects-container for-left">
-         <!-- Projects will be inserted dynamically -->
-        </div>
-      </section>
- <!------------PROJECTS SECTION ENDS ----------------->
-
-
- <!------------CONTACE ME SECTION STARTS ----------------->
-      <section class=" section contact-me" id="section-contact">
-        <div class="heading-block">
-          <h2 class="heading">
-              <svg>
-                <use xlink:href="assets/img/sprite.svg#icon-headphones"></use>
-              </svg>
-          
-           Contact<span class="me"> Me</span>
-          </h2>
-        </div>
-
-        <div class="contact-container">
-          <div class="content ">
-         <div class="image-box slide-in from-left">
-           <img src="./assets/img/contactimg.webp" alt="contact img">
-         </div>
-         <form class="slide-in from-right" action="https://formsubmit.co/shubham89509@gmail.com" method="POST">
-           <div class="container">
-             <div class="input-field">
-               <input type="text" placeholder="Name" name="name" required>
-               <svg>
-                 <use xlink:href="assets/img/sprite.svg#icon-user"></use>
-               </svg>  
-             </div> 
-
-             <div class="input-field">
-              <input type="email" placeholder="Email" name="email" required>
-              <svg>
-                <use xlink:href="assets/img/sprite.svg#icon-mail"></use>
-              </svg>  
-            </div> 
-
-            <div class="input-field">
-              <input type="number" placeholder="Phone" name="phone" required>
-              <svg>
-                <use xlink:href="assets/img/sprite.svg#icon-phone"></use>
-              </svg>  
-            </div> 
-
-            <div class="input-textarea">
-              <textarea name="message" placeholder="Message" required spellcheck="false" style="height: 140px; width:450px;" ></textarea>
-              <svg>
-                <use xlink:href="assets/img/sprite.svg#icon-message"></use>
-              </svg> 
-            </div> 
-           </div>
-           <div class="btn-box"><button >Submit <svg>
-            <use xlink:href="assets/img/sprite.svg#icon-paper-plane"></use>
-          </svg> </button></div>
-         </form>
-        </div>
-        </div>
-      </section>
-
-      <!------------CONTACE ME SECTION ENDS ----------------->
-
-
-      <!------------------- FOOTER STARTS -------------------->
-
-      <footer>
-        <div class="footer-box">
-
-
-          <div class="my-details">
-            <h1>Shubham Singh</h1>
-            <p>Thanks for the visit <span>🙏</span> </p>
-            <h2>Contact Info</h2>
-            <div class="contact-box">
-              <div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-phone"></use>
-                </svg> 
-                <span>+91 89509 89378</span>
-              </div>
-
-              <div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-mail"></use>
-                </svg> 
-                <span>shubham89509@gmail.com</span>
-              </div>
-
-              <div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-location-pin"></use>
-                </svg> 
-                <span>Rewari, Haryana,India 123501</span>
-              </div>
-            </div>
-
-          </div>
-
-<!-- --------------------------------------------------------------- -->
-
-          <div class="quick-links">
-            <h2>Quick Links</h2>
-            <ul>
-              <li><a href="#section-home"><div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"></use>
-                </svg> Home</a></li>
-              <li><a href="#section-about"><div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"></use>
-                </svg> About</a></li>
-              <li><a href="#section-skills"><div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"></use>
-                </svg> Skills & Education</a></li>
-              <li><a href="#section-work"><div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"></use>
-                </svg> Work</a></li>
-              <li><a href="#section-contact"><div class="line">
-                <svg>
-                  <use xlink:href="assets/img/sprite.svg#icon-arrow-with-circle-down"></use>
-                </svg> Contact</a></li>
+            <ul class="tags" aria-label="Tech used">
+              <li>Django</li><li>DRF</li><li>MySQL 8</li><li>Celery</li><li>Redis</li><li>Razorpay</li><li>Next.js</li><li>Docker Compose</li><li>AWS EC2</li>
             </ul>
           </div>
-          <div class="social">
-            <h2>Socials</h2>
-            <ul>
-              <li><a href="https://github.com/shubham89509" target="_blank"><svg>
-                <use xlink:href="assets/img/sprite.svg#icon-github"></use>
-              </svg></a></li>
-              <li><a href="https://twitter.com/SinghNny" target="_blank"><svg>
-                <use xlink:href="assets/img/sprite.svg#icon-twitter"></use>
-              </svg></a></li>
-              <li><a href="mailto:shubham89509@gmail.com" target="_blank"><svg>
-                <use xlink:href="assets/img/sprite.svg#icon-mail"></use>
-              </svg></a></li>
-              <li><a href="https://www.linkedin.com/in/shubham-singh-mmmm/" target="_blank"><svg>
-                <use xlink:href="assets/img/sprite.svg#icon-linkedin"></use>
-              </svg></a></li>
+
+          <div class="story">
+            <div class="story__step">
+              <p class="label">Problem</p>
+              <p>Payments were being <strong>silently lost</strong>. The system trusted Razorpay webhooks alone, so a delivery that never arrived meant a donation that was never recorded.</p>
+            </div>
+            <div class="story__step">
+              <p class="label">What I built</p>
+              <p>A payment-transaction and event ledger. Every delivery is logged, duplicates are dropped by unique event ID, and failed signature checks are stored as rejected.</p>
+            </div>
+            <div class="story__step">
+              <p class="label">Safety net</p>
+              <p>Hourly two-way reconciliation on Celery beat. It re-checks every pending local payment and scans the last 1,000 gateway payments for ones with no local record.</p>
+            </div>
+          </div>
+
+          <figure class="flow" aria-labelledby="flow-cap">
+            <ol class="flow__track">
+              <li class="node">
+                <span class="node__k">gateway</span>
+                <strong>Razorpay</strong>
+                <span>Payment captured</span>
+              </li>
+              <li class="edge" aria-hidden="true"><span>webhook</span><i></i></li>
+              <li class="node node--key">
+                <span class="node__k">event ledger</span>
+                <strong>Log every delivery</strong>
+                <span>Dedupe by event ID · store bad signatures as rejected</span>
+              </li>
+              <li class="edge" aria-hidden="true"><span>verified</span><i></i></li>
+              <li class="node">
+                <span class="node__k">django</span>
+                <strong>Donation recorded</strong>
+                <span>Receipt · WhatsApp · email</span>
+              </li>
+            </ol>
+            <div class="flow__loop">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg>
+              <div>
+                <span class="node__k">celery beat · every hour</span>
+                <p><strong>Reconcile both ways.</strong> Re-check every pending local payment, then scan the last 1,000 gateway payments and recover any the webhook missed</p>
+              </div>
+            </div>
+            <figcaption id="flow-cap">Payment flow after the fix. The webhook is the fast path; the hourly reconcile makes sure nothing is lost if it never arrives</figcaption>
+          </figure>
+
+          <div class="case__cols">
+            <ul class="list">
+              <li>Management commands to recover stuck payments, report the backlog, revert wrong matches and purge stale transactions</li>
+              <li>Guards so automation can't do damage: stricter donor matching, a check against the wrong Razorpay account, and a date cutoff that protects historical records</li>
+              <li>pytest suites for webhook handling, reconciliation, recovery and cutoff logic</li>
+            </ul>
+            <ul class="list">
+              <li>UPI payments with UTR capture and a staff verification dashboard; bank, cash-in-hand, expense and vendor modules</li>
+              <li>Role-based access with scoped roles and a permission-management UI; donor ID cards with a public verification page</li>
+              <li>Daily reminders on Celery beat, WhatsApp templates, payment-link resend by SMS and email, PAN enforcement on large donations</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="case-pair">
+          <article class="case">
+            <p class="case__no">02</p>
+            <h3>KaushGar Setu</h3>
+            <p class="case__sub">Skill-development platform moving student leads from campaign to placement, across about 25 user roles</p>
+            <div class="pipeline" aria-label="Lead lifecycle">
+              <span>Campaign</span><span>Lead</span><span>Counselling</span><span>Enrolment</span><span>Training</span><span>Placement</span>
+            </div>
+            <ul class="list">
+              <li>Data scoping so centre counsellors see only their centre's leads and online counsellors only their assigned projects</li>
+              <li>A role-scoped Django admin across 11 apps, kept in step with the central permission catalogue by a <code>sync_admin_access</code> command</li>
+              <li>Leads de-duplicated by mobile number with a database-level unique constraint; centres assigned automatically by geography</li>
+              <li>Campaign redirects with click and registration attribution, and a referral-partner module with earnings, KYC and withdrawals</li>
+            </ul>
+            <p class="fix"><span class="label">Production fix</span>Fail-fast Redis timeouts that ended 502 errors on OTP requests, plus Nginx routing so Django admin and Next.js share one domain</p>
+            <ul class="tags" aria-label="Tech used">
+              <li>Django</li><li>DRF</li><li>PostgreSQL (RDS)</li><li>Celery</li><li>Redis</li><li>JWT</li><li>Next.js</li><li>TypeScript</li>
+            </ul>
+          </article>
+
+          <article class="case">
+            <p class="case__no">03</p>
+            <h3>Zucol Tasks</h3>
+            <p class="case__sub">Internal product for assigning, tracking and reporting work across teams, with SLA tracking, reminders and AI-assisted task intake</p>
+            <ul class="list">
+              <li>Task authorisation in the service layer: team leads manage their team's tasks, assignment follows reporting lines, boards can be shared</li>
+              <li>Those rules covered by pytest authorisation and visibility tests</li>
+              <li>Team hierarchy, per-project roles and project documents, shipped through a series of schema migrations</li>
+              <li>Led a large Next.js redesign: executive, team and personal dashboards, activity feed, calendar, timeline and milestone views</li>
+            </ul>
+            <p class="fix"><span class="label">Production fix</span>Google retired the Gemini model the app used. I migrated AI intake to a supported model and fixed the thinking-budget setting that was causing 400 errors</p>
+            <ul class="tags" aria-label="Tech used">
+              <li>Django 5</li><li>DRF</li><li>PostgreSQL</li><li>Celery</li><li>Redis</li><li>Next.js 15</li><li>Gemini API</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section section--sunk" id="approach" aria-labelledby="approach-title">
+      <div class="wrap approach">
+        <header class="section__head">
+          <p class="label">Approach</p>
+          <h2 id="approach-title">How I keep live systems correct</h2>
+        </header>
+        <dl class="rules">
+          <div><dt>Assume the webhook won't come</dt><dd>Make external events idempotent, log every delivery, and reconcile against the source of truth on a schedule</dd></div>
+          <div><dt>Put the rule in the database</dt><dd>Unique constraints, scoped querysets and migrations with backfills, so the data can't drift from the business rule</dd></div>
+          <div><dt>Test where money and access live</dt><dd>pytest around payments, reconciliation cutoffs and permissions. They cost the most when they break</dd></div>
+          <div><dt>Back up before the risky change</dt><dd>Branch-based PRs, backups before migrations, and fixing production config myself: proxies, CSRF, Celery beat, Redis</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">Experience</p>
+          <h2 id="exp-title">Where I've worked</h2>
+        </header>
+        <ol class="jobs">
+          <li>
+            <p class="jobs__when">09/2022 – now</p>
+            <div>
+              <h3>Python Developer (Django / DRF)</h3>
+              <p class="jobs__org">Zucol</p>
+              <ul class="list">
+                <li>Backend and full-stack developer on three production platforms: donation management, a government-aligned skill-development platform, and an internal task product</li>
+                <li>Designed Django/DRF APIs, data models and migrations, and the matching Next.js / TypeScript screens, through PR workflows on GitHub</li>
+                <li>Handled production config and incidents: Celery beat, reverse-proxy routing, CSRF trusted origins, Redis timeouts, backups before risky changes</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="jobs__when">03/2021 – 06/2021</p>
+            <div>
+              <h3>Full Stack Developer Intern</h3>
+              <p class="jobs__org">MilestoneOS, Noida</p>
+              <ul class="list">
+                <li>Built JavaScript modules and HTML/CSS interfaces for web applications</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section section--sunk" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">Stack</p>
+          <h2 id="stack-title">What I use in production</h2>
+        </header>
+        <dl class="stack">
+          <div><dt>Backend</dt><dd>Python, Django, Django REST Framework, SimpleJWT, Celery and Celery Beat, REST API design, Django Admin customisation</dd></div>
+          <div><dt>Data</dt><dd>PostgreSQL, MySQL, Redis, SQLite. Schema design, migrations, data backfills</dd></div>
+          <div><dt>Integrations</dt><dd>Razorpay webhooks, signature verification and reconciliation, UPI, SMTP, WhatsApp templates, Google Gemini API</dd></div>
+          <div><dt>Frontend</dt><dd>Next.js, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap</dd></div>
+          <div><dt>DevOps</dt><dd>Docker, Docker Compose, Ubuntu, Nginx, Gunicorn, PM2, AWS EC2 and RDS, Git and GitHub</dd></div>
+          <div><dt>Testing</dt><dd>pytest, API testing with Postman, functional testing, UAT</dd></div>
+        </dl>
+
+        <div class="more">
+          <div>
+            <h3 class="label">Education</h3>
+            <ul class="rows">
+              <li><span><strong>Master of Computer Applications</strong>Indira Gandhi University, Meerpur</span><span class="meta">2019 – 2021</span></li>
+              <li><span><strong>Bachelor of Computer Applications</strong>KLP College, Rewari</span><span class="meta">2015 – 2018</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="label">Earlier side projects</h3>
+            <ul class="rows">
+              <li><span><a href="https://sunny-dusk-ea4d24.netlify.app/" target="_blank" rel="noopener"><strong>Password Generator</strong></a>Vanilla JavaScript</span><a class="meta" href="https://github.com/shubham89509/javascript-projects/tree/main/Password-Generator-main" target="_blank" rel="noopener">Code</a></li>
+              <li><span><a href="https://peppy-druid-8bec51.netlify.app/" target="_blank" rel="noopener"><strong>Sticky Notes</strong></a>Notes saved in localStorage</span><a class="meta" href="https://github.com/shubham89509/javascript-projects/tree/main/Sticky-Notes-App-main" target="_blank" rel="noopener">Code</a></li>
+              <li><span><a href="https://totictak.netlify.app/" target="_blank" rel="noopener"><strong>Tic-Tac-Toe</strong></a>Two-player browser game</span><a class="meta" href="https://github.com/shubham89509/javascript-projects/tree/main/Tic-Tac-Toe-JavaScript-main" target="_blank" rel="noopener">Code</a></li>
             </ul>
           </div>
         </div>
-        <div class="split"></div>
-        <h6 class="footer-msg">Made with <span>💙</span> by <a href="https://twitter.com/SinghNny" target="_blank""> @Shubham</a> </h6>
+      </div>
+    </section>
 
-      </footer>
-      
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div class="contact__intro">
+          <p class="label">Contact</p>
+          <h2 id="contact-title">Hiring a Python or Django developer?</h2>
+          <p class="section__lede">Send me the role and the team. Email is the quickest way to reach me</p>
 
+          <div class="card-me">
+            <img src="assets/img/shubham-portrait.webp" alt="Shubham Singh" width="64" height="64" loading="lazy" />
+            <div>
+              <strong>Shubham Singh</strong>
+              <span>Python Developer at Zucol since 09/2022</span>
+              <span>Rewari, Haryana, India</span>
+            </div>
+          </div>
 
-    </main>
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  </body>
+          <ul class="contact__list">
+            <li>
+              <span class="meta">Email</span>
+              <a href="mailto:shubham89509@gmail.com">shubham89509@gmail.com</a>
+              <button type="button" class="copy" data-copy="shubham89509@gmail.com">Copy</button>
+            </li>
+            <li><span class="meta">Phone</span><a href="tel:+918950989378">+91 89509 89378</a></li>
+            <li><span class="meta">LinkedIn</span><a href="https://www.linkedin.com/in/shubham-singh-mmmm/" target="_blank" rel="noopener">in/shubham-singh-mmmm</a></li>
+            <li><span class="meta">GitHub</span><a href="https://github.com/shubham89509" target="_blank" rel="noopener">shubham89509</a></li>
+          </ul>
+        </div>
+
+        <form class="form" action="https://formsubmit.co/shubham89509@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from your portfolio" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" type="text" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" type="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="f-company">Company <span>Optional</span></label>
+            <input id="f-company" type="text" name="company" autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" name="message" rows="5" required placeholder="The role and the team"></textarea>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--lg" type="submit">Send message</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Shubham Singh<span class="footer__time" id="localTime"></span></span>
+      <span class="footer__links">
+        <a href="https://github.com/shubham89509" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shubham-singh-mmmm/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/pdf/Shubham_Singh_Resume.pdf" download>Résumé</a>
+        <a href="#top">Back to top ↑</a>
+      </span>
+    </div>
+  </footer>
+</body>
 </html>
